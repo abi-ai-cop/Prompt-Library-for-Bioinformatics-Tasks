@@ -15,7 +15,7 @@ This file is updated after every working session. It is public so that the autho
 
 Add your name here if you are willing to review submissions.
 
-- {{Name}} — domains: {{Literature & writing / Coding & pipelines / Genomics & annotation / Other}}
+- Mohamed Mostafa Mohamed — domains: Genomics & annotation
 
 ## Working session leads
 
