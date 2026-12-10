@@ -331,3 +331,51 @@ Total | 17/25
 **Must fix before acceptance:** The author field is incomplete: provide the author's full name and affiliation alongside the ORCID. Also, verify and record the exact model version identifiers, as the current names may not be sufficient for reproducibility. The cross-model comparison would be stronger with actual outputs or a structured comparison of the errors each model identified, the corrections made, and any incorrect or missing fixes. The validation section confirms reproduction of the original failure but does not clearly document tests of the corrected scripts or their results.
 
 **Would improve it further:** Clarify the discrepancy between the stated FASTQ filenames and the filenames used in the script, and ensure the expected output reflects the full debugging task rather than just one error message.
+
+---
+
+### 0002 — Debug a pandas KeyError in a gene counts pipeline
+**Submitter:** Aïda Ouangraoua, Université de Sherbrooke (0000-0002-2040-4948)
+
+**Review by** @ECHOPI207 (Mohamed Mostafa Mohamed) — 2026-12-10
+
+| Criterion | /5 | Justification |
+|---|---|---|
+| Clarity | 5 | Objective is explicit and each variant has a specified expected output format (entry §Expected output format). |
+| Effectiveness | 4 | Variant B produces correct, complete, validated responses; reviewer replications on four further models (below) all reproduce its diagnosis. Held from 5 because the beginner-facing Variant A ships non-running "corrected" code on both entry models — the entry's own central finding. |
+| Reusability | 5 | Variable parts are marked (`{{COLUMN_NAME}}`, `{{PASTE CODE HERE}}`), and the fixture ships with run instructions, so another researcher can re-run the comparison directly. |
+| Robustness | 4 | Three variants × two model families with the divergence analysed (withholding code vs conditional templates). Reviewer replications confirm the Variant B result across five families, but the score reflects the entry's own coverage: single runs per cell on a single fixture, which the entry itself flags. |
+| Documentation | 4 | Every template field is filled and failure modes follow the required format with model, version, date and detection method; held from 5 by three small documentation inaccuracies listed below. |
+| **Total** | **22/25** | Meets the acceptance bar (≥15/25, Documentation ≥3). **Verdict: accept with fixes.** |
+
+### Reviewer notes
+
+**Strongest aspect:** The layered-fault fixture and the executed validation behind it. I reproduced every executable claim in the entry independently (pandas 2.1.4, fixture as shipped): the original script raises `KeyError: 'gene_id'`; fixing only the comment line and the gene column then raises `KeyError: 'Column not found: count'`, exactly as the entry states; Variant A's "corrected" code fails identically to the input; and Gemini's Variant B Scenario A template runs as written and returns the correct per-gene totals (361, 127, 990, 266, 194 — each hand-verified against the source rows). The three-fault design cleanly isolates the prompt-strategy effect, and the disclosure that Variant C was re-run after a paste error (Known limitations) is exactly the kind of honesty this library exists to record.
+
+As a further check I ran Variant B blind (prompt, script and error only, no file access) on four more models. All four found all three faults — comment line, `Geneid`, per-sample columns with no `count` — predicted the second KeyError, and asked to inspect the file before finalising code, replicating the entry's Variant B behaviour. Combining the entry's runs with these replications, Variant B's central claim now holds across six runs and five model families:
+
+| Variant B run | Comment line | `Geneid` | No `count` column | Asked to inspect? | Code status |
+|---|---|---|---|---|---|
+| GPT-5.6 Luna (entry) | Yes | Yes | Yes | Yes | Withheld pending inspection |
+| Gemini 2.5 Flash (entry) | Yes | Yes | Yes | Yes | Runs; verified correct against the fixture |
+| Muse Spark 1.3 (reviewer) | Yes | Yes | Yes | Yes | Conditional; tab branch collapses this fixture, `sep=","` runs correctly |
+| Biomni Lab (reviewer) | Yes | Yes | Yes | Yes | Runs with correct sample sums, but also sums annotation columns |
+| Gemini Neon (reviewer) | Yes | Yes | Yes | Yes | Placeholder template; withheld pending inspection |
+| Claude Opus 5 (reviewer) | Yes | Yes | Yes | Yes | Guarded placeholder config; exits until inspection values are filled |
+
+Two divergences are worth recording. Within the Gemini family, the entry's 2.5 Flash produced verified runnable code while Neon withholds runnable code pending inspection, like GPT-5.6 Luna — the diagnosis is stable across versions, the willingness to ship code is not. And the Muse run's conditional featureCounts branch assumed tab separation, which collapses this comma-separated fixture into one column (its own guard then stops with a clear message); with `sep=","` the same branch runs correctly. Together these support the entry's conclusion that the prompt, not the model, drives the diagnosis, while showing that conditional-code readiness still varies by model — and, as the Biomni run shows, by what the code chooses to sum.
+
+**Must fix before acceptance:**
+
+1. **Failure mode 2 overstates its own extract.** The bullet says Gemini "stated the script contained no syntax or logical errors" (Failure modes observed), but the Variant C extract records only that Gemini suggested pandas might not be installed or the file absent, and asked for the traceback. Either quote the "no errors" sentence in the extract or soften the bullet to what the extract supports.
+2. **Fixture README contains a wrong sentence.** `fixtures/0002/README.md` says "A fix that addresses only the first two still raises `KeyError: 'gene_id'`" — fixing the comment line and the gene column raises the KeyError on `count`, as the next sentence correctly says (verified by execution). The first sentence should be deleted or corrected.
+3. **Model naming is inconsistent.** Metadata records "GPT-5.6 Luna" while the comparison table uses "ChatGPT GPT-5.6 Luna". One consistent version string matters for later re-testing; please align them.
+
+**Would improve it further:**
+
+- Split the "Proposed code runs?" column into "runs" and "runs and is correct". The binary column is accurate for the entry's own six cells, but the Biomni replication shows what it cannot express: its conditional dispatch code executes against the fixture and returns correct per-sample sums, yet because it treats every non-gene column as a value column it also sums `Chr`, `Start`, `End`, `Strand` and `Length` — genomic coordinates aggregated as if they were counts (verified by local execution). Runnable and correct are different outcomes, and this entry's measurement table is exactly where that distinction belongs; across the six Variant B runs the code outcome is really three-way (verified runnable and correct; runnable but summing annotation columns; deliberately non-runnable pending inspection).
+- Repeat runs per variant × model cell. The entry is right that single runs cannot separate strategy effect from sampling variance; even two repeats of Variant A would show whether the whitespace hypothesis is stable. (The reviewer replications above strengthen confidence in Variant B specifically, but they do not substitute for entry-side repeats across all variants.)
+- Label Variant B explicitly as the recommended variant. A beginner landing on this entry will likely start with Variant A, which the entry shows produces copy-pasteable broken code; a one-line pointer to B would prevent the exact harm the entry documents.
+- Consider a second fixture with tab separation. The blind reviewer runs raised separator mismatch unprompted; real featureCounts output is tab-separated, and this comma-only fixture cannot test whether models handle that fault.
+
+*Mohamed Mostafa Mohamed / 2026-12-10 / 22/25*
