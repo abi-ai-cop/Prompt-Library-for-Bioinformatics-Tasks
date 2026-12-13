@@ -1,7 +1,7 @@
 # Sprint tasks — Genomics and annotation
 
 **Domain:** Genomics & annotation\
-**Lead:** Chioma Oselu, with Musaula\
+**Lead:** Chioma Oselu\
 **Date:** 2026-12-14\
 **Target:** 8 entries
 
