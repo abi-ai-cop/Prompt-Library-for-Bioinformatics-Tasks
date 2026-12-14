@@ -8,7 +8,7 @@
 | **Title** | Check rsID variant annotations from a language model against Ensembl |
 | **Domain** | Genomics & annotation |
 | **Organism or data type** | Human; germline single-nucleotide variants identified by rsID |
-| **Author** | Effiong Ubokobong, Independent Researcher, ORCID: none |
+| **Author** | Effiong Ubokobong, Independent Researcher, ORCID: [0009-0004-2463-2501](https://orcid.org/0009-0004-2463-2501) |
 | **Date tested** | 2026-12-14 |
 | **Models tested** | GPT-6 (ChatGPT, Free tier); Gemini 4 Hydrogen (web, Free tier) |
 | **Web search** | Off for all runs |
