@@ -154,7 +154,7 @@ which allele or locus is reported.
 
 ## Validation performed
 
-Each value was compared, using scripted queries (not the Ensembl web pages), with Ensembl REST (release 116, GRCh38)
+Values were tested both ways: by hand on the Ensembl website (the author, table below) and through the APIs. The API comparison used Ensembl REST (release 116, GRCh38)
 `variation`, `vep` and gene `lookup` endpoints, the Ensembl GRCh37 REST server for GRCh37
 positions, and the NCBI dbSNP refsnp API for transcript and protein numbering, retrieved
 2026-12-14. Note: Ensembl's "most severe consequence" for rs2814778 is
