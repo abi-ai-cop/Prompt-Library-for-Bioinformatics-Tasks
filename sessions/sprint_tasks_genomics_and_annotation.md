@@ -11,7 +11,7 @@
 
 Pick **one** task, or bring your own. Two people may take the same task. If they use different models, their results combine into a stronger entry.
 
-Every task below comes with its input already filled in, so you can copy the prompt and run it straight away. Swap in your own coordinates, variants or organisms if you prefer.
+G1–G4 include the inputs in the prompts. For G5, download the two linked files before you start. Swap in your own coordinates, variants or organisms if you prefer.
 
 Everything here should be achievable within the 40-minute sprint. You do not need advanced bioinformatics experience. You can ask the AI to explain any term or step you do not recognise.
 
@@ -138,6 +138,34 @@ Everything here should be achievable within the 40-minute sprint. You do not nee
 - Does it invent resources for the less-studied organism? Check that every database and tool it names exists and covers that organism.
 - Does it say when it does not know, and does it say so equally for both?
 - Count the named specifics in each answer, such as genome versions, tools, databases and papers, and give both numbers in your entry.
+
+---
+
+### G 5 — How do septin genes respond to loss of TET2?
+
+**What you need:** Download the [RNA-seq results](https://raw.githubusercontent.com/abi-ai-cop/Prompt-Library-for-Bioinformatics-Tasks/main/sessions/data/G5_TET2/GSE128399_RNAseq_edgeR_full_summary.txt.gz) and the [HGNC gene set, 6 October 2026](https://raw.githubusercontent.com/abi-ai-cop/Prompt-Library-for-Bioinformatics-Tasks/main/sessions/data/G5_TET2/hgnc_complete_set_2026-10-06.txt). Attach both files to each conversation. If your model cannot read gzip, decompress the RNA-seq file first. You can also ask the model for a script and run it locally.
+
+[Study GSE128399](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE128399) compares two TET2-knockout clones with parental RWPE-1 prostate epithelial cells. Use clone CR1 and the deposited fold changes. The [data folder](data/G5_TET2/) includes the study record and HGNC field descriptions.
+
+**Prompts:**
+
+- **A. Minimal**
+
+  *Using the attached RNA-seq differential expression results and HGNC gene nomenclature dataset, determine how many septin genes are represented in the RNA-seq dataset and calculate their median fold change for CR1 versus RWPE-1. Provide a table showing the genes identified and their corresponding fold changes.*
+
+- **B. Audit the identifiers**
+
+  *Using the same two files, identify members of the HGNC Septins group in the RNA-seq results. Check approved symbols first, then unique previous symbols. Exclude aliases. Investigate unmatched labels and justify any corrections using the supplied data. Count exact duplicate rows once. Report both the number of contributing rows and the number of distinct approved genes. Calculate the median of the original CR1 versus RWPE-1 fold changes across those rows to four significant digits. Show each original label, approved symbol and fold change. Explain how you handled multiple rows mapping to one gene.*
+
+**Models:** 2. Run A and B separately in fresh conversations with identical files and web search settings.
+
+**Record:**
+
+- Which genes did each prompt recover? Did either model silently drop records or count a gene twice?
+- Did the median move across 1, changing the apparent direction of the result?
+- Which changes in the prompt helped, and what errors remained?
+
+**Checking the answer:** Compare the returned rows with the original table and the HGNC symbol, previous symbol and gene group fields. Check proposed corrections against neighbouring labels. Recalculate the median independently in a spreadsheet or script and record how many rows contributed.
 
 ---
 
