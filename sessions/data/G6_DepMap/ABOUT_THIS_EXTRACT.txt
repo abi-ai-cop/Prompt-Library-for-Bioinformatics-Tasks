@@ -1,0 +1,18 @@
+ABOUT THIS EXTRACT
+
+msb0010-0733-sd1.xlsx
+  Supplementary Dataset S1 of Hart T, Brown KR, Sircoulomb F, Rottapel R, Moffat J. Measuring error rates in
+  genomic perturbation screens: gold standards for human functional genomics. Molecular Systems Biology
+  2014;10:733 (doi:10.15252/msb.20145216). Unchanged file. Licence: CC BY 4.0.
+
+CRISPRGeneEffect_48_cell_lines.csv
+  The header line and 48 of the 1,150 data lines of CRISPRGeneEffect.csv, DepMap Public 24Q2 (Broad
+  Institute; Figshare+ doi:10.25452/figshare.plus.25880521.v1), copied without any change. The 48 lines are
+  the cell lines named in the sheet "sample-key" of Dataset S1 that have a CRISPR screen in this release:
+  47 are matched on the DepMap field StrippedCellLineName, and OVCAR3 is the DepMap model NIH:OVCAR-3
+  (ACH-000001). The other 24 cell lines of the sample key have no CRISPR screen in the release.
+  Empty cells are missing values. Licence: CC BY 4.0.
+
+Model.csv, DepMap_24Q2_README.txt
+  Cell line annotation and release documentation of DepMap Public 24Q2 (README.txt, renamed). Unchanged
+  files. Licence: CC BY 4.0.

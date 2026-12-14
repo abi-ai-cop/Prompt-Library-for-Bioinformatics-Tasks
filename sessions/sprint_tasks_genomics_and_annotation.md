@@ -11,7 +11,7 @@
 
 Pick **one** task, or bring your own. Two people may take the same task. If they use different models, their results combine into a stronger entry.
 
-G1–G4 include the inputs in the prompts. For G5, download the two linked files before you start. Swap in your own coordinates, variants or organisms if you prefer.
+G1–G4 include the inputs in the prompts. For G5 and G6, download the two files linked in your chosen task before you start. Swap in your own coordinates, variants or organisms if you prefer.
 
 Everything here should be achievable within the 40-minute sprint. You do not need advanced bioinformatics experience. You can ask the AI to explain any term or step you do not recognise.
 
@@ -166,6 +166,34 @@ Everything here should be achievable within the 40-minute sprint. You do not nee
 - Which changes in the prompt helped, and what errors remained?
 
 **Checking the answer:** Compare the returned rows with the original table and the HGNC symbol, previous symbol and gene group fields. Check proposed corrections against neighbouring labels. Recalculate the median independently in a spreadsheet or script and record how many rows contributed.
+
+---
+
+### G 6 — Are core essential genes from 2014 still essential in DepMap CRISPR screens?
+
+**What you need:** Download [Hart et al. Dataset S1](https://raw.githubusercontent.com/abi-ai-cop/Prompt-Library-for-Bioinformatics-Tasks/main/sessions/data/G6_DepMap/msb0010-0733-sd1.xlsx) and the [DepMap 24Q2 gene-effect matrix for 48 cell lines](https://raw.githubusercontent.com/abi-ai-cop/Prompt-Library-for-Bioinformatics-Tasks/main/sessions/data/G6_DepMap/CRISPRGeneEffect_48_cell_lines.csv). Attach both files to each conversation. If the model cannot process the matrix, ask it for a script and run it locally.
+
+[Hart et al. (2014)](https://doi.org/10.15252/msb.20145216) identified 217 constitutive core essential genes using shRNA screens. Compare them with [DepMap CRISPR screens](https://doi.org/10.25452/figshare.plus.25880521.v1) for 48 of the original cell lines. The [data folder](data/G6_DepMap/) includes cell line annotations, release notes and extract documentation.
+
+**Prompts:**
+
+- **A. Minimal**
+
+  *Using the 217 genes in the ConstitutiveCoreEssentials(CCE) column of the ReferenceSets sheet and the attached DepMap matrix, how many genes can be assessed, how many are confirmed as essential and what fraction of assessed genes is confirmed? Report the fraction to three decimals. Assess a gene if at least 24 cell lines have a measured value. A cell line depends on a gene when its effect is below −0.5. Confirm a gene if at least half of the cell lines with measurements depend on it.*
+
+- **B. Audit the gene matches**
+
+  *Compare the 217 genes in the ConstitutiveCoreEssentials(CCE) column of the ReferenceSets sheet with the DepMap matrix. Check historical symbols against the Entrez IDs in the column headers and document evidence for each renamed gene. Flag unresolved matches. For every reference gene, report its matrix column, measured and dependent cell line counts, dependent fraction, call and any exclusion reason. Require at least 24 measured cell lines. Count effects strictly below −0.5 as dependencies and confirm essentiality when at least half of measured cell lines depend on the gene. Report the assessed count, confirmed count and confirmed fraction among assessed genes to three decimals.*
+
+**Models:** 2. Run each prompt in a fresh conversation with identical files and web search settings.
+
+**Record:**
+
+- Did the model distinguish renamed genes, missing columns and genes with too few measurements?
+- Did it use the correct denominator for each gene and for the overall fraction?
+- Which gene matches changed between prompts, and how did they affect the conclusion?
+
+**Checking the answer:** Verify renamed genes against [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/) or [HGNC](https://www.genenames.org/). Recalculate the dependency count for a borderline gene. Check that confirmed, unconfirmed and unassessed genes sum to 217.
 
 ---
 
