@@ -3,7 +3,7 @@
 A community-authored, citable collection of tested prompts for LLM-assisted
 bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatics**.
 
-**Status:** v0.1.0 — released 31 December 2026 · 23 entries
+**Status:** v0.1.0 — released 31 December 2026 · 24 entries
 
 | Entry | Domain | State |
 |---|---|---|
@@ -95,9 +95,9 @@ CITATION.cff
 
 | Domain | Lead | Working session |
 |---|---|---|
-| Literature & writing | Yaa Adutwumwaa Obeng | October 2026 |
-| Coding & pipelines | Saifeldeen Elshahawy | November 2026 |
-| Genomics & annotation | Not yet confirmed | December 2026 |
+| Literature & writing | Yaa Adutwumwaa Obeng | 29 October 2026 |
+| Coding & pipelines | Saifeldeen Elshahawy | 25 November 2026 |
+| Genomics & annotation | Chioma Oselu and Musalula Sinkala | 14 December 2026 |
 
 ## Licence and citation
 
