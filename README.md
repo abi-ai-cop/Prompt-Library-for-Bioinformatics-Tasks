@@ -111,7 +111,7 @@ CITATION.cff
 
 Prompts and documentation: **CC BY 4.0**.
 
-Elshahawy S, El-Tony Y, Fadlelmola FM, Hassan AMA, Obeng YA, Onyido CO, Reva O,
+Elshahawy S, El-Tony Y, Fadlelmola FM, Hassan AMA, Obeng YA, Oselu CO, Reva O,
 Sinkala M, Ubokobong E, Ouangraoua A. *ABI AI CoP Shared Prompt Library for
 Bioinformatics* (v0.1.0). Zenodo, 2026.
 [10.5281/zenodo.25843995](https://doi.org/10.5281/zenodo.25843995)
