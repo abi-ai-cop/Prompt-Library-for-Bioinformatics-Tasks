@@ -9,8 +9,8 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 |---|---|---|
 | [0001](prompts/0001-nextflow-failing-process-debug.md) Nextflow process debugging | Coding & pipelines | **Tested** — 5 variants x 2 models, 3 failure modes confirmed at runtime |
 | [0002](prompts/0002-debug-pandas-keyerror.md) pandas KeyError debugging | Coding & pipelines | **Tested** — 3 variants × 2 models, reproducible fixture, 3 failure modes |
-| [0003](prompts/0003-literature-synthesis-table.md) Literature synthesis | Literature & writing | *Untested draft — owner needed* |
-| [0004](prompts/0004-plasmodium-variant-interpretation.md) *P. falciparum* variant interpretation | Genomics & annotation | *Untested draft — owner needed* |
+| [0003](prompts/0003-literature-synthesis-table.md) Literature synthesis | Literature & writing | **Tested** |
+| [0004](prompts/0004-plasmodium-variant-interpretation.md) *P. falciparum* variant interpretation | Genomics & annotation | **Tested** |
 | [0005](prompts/0005-human-milk-bank-studies.md) Summarizing peer-reviewed studies | Literature & writing | **Tested**  |
 | [0006](prompts/0006-weakly-supervised-hypothesis-driven-machine-learning-pipelines.md) Hypothesis learning and testing | Coding & pipelines | **Tested**  |
 | [0007](prompts/0007-interpreting-stable-SNP-signals-in-rheumatoid-arthritis.md) Interpret stable RA SNP signals | Genomics & annotation | **Tested**  |
