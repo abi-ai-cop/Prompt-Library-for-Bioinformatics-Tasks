@@ -12,7 +12,7 @@ Homo sapiens — rheumatoid arthritis case-control SNP genotype data
 
 ### Author — name, affiliation, ORCID
 
-Abdulaziz Mohammed — Biomedical Engineering, Minia University, Egypt — ORCID: 0009-0003-7576-9156
+Abdelaziz Mohamed Abdelaziz Hassan — Biomedical Engineering, Minia University, Egypt — ORCID: 0009-0003-7576-9156
 
 ### Models and versions tested
 
