@@ -3,7 +3,7 @@
 A community-authored, citable collection of tested prompts for LLM-assisted
 bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatics**.
 
-**Status:** v0.1 in progress · target release December 2026
+**Status:** v0.1.0 — released 31 December 2026 · 23 entries
 
 | Entry | Domain | State |
 |---|---|---|
