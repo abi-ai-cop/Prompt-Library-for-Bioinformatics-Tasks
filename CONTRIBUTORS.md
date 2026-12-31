@@ -63,4 +63,4 @@ Issue numbers, in the order the reviews were posted.
 |---|---|---|
 | D1, 29 October 2026 | Literature & writing | Yaa Adutwumwaa Obeng |
 | D2, 25 November 2026 | Coding & pipelines | Saifeldeen Elshahawy |
-| D3, December 2026 | Genomics & annotation | Chioma Oselu Onyido & Musalula Sinkala |
+| D3, December 2026 | Genomics & annotation | Chioma Oselu & Musalula Sinkala |
