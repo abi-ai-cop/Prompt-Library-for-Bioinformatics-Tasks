@@ -103,8 +103,8 @@ CITATION.cff
 
 | Domain | Lead | Working session | Entries in v0.1.0 |
 |---|---|---|---:|
-| Literature & writing | Yaa Adutwumwaa Obeng | 19 October 2026 | 8 |
-| Coding & pipelines | Saifeldeen Elshahawy | 15 November 2026 | 11 |
+| Literature & writing | Yaa Adutwumwaa Obeng | 29 October 2026 | 8 |
+| Coding & pipelines | Saifeldeen Elshahawy | 25 November 2026 | 11 |
 | Genomics & annotation | Chioma Oselu and Musalula Sinkala| 14 December 2026 | 5 |
 
 ## Licence and citation
