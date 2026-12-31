@@ -1,5 +1,3 @@
-The same entry is submitted as a file in pull request #28.
-
 ### Short title
 
 Check rsID variant annotations from a language model against Ensembl
