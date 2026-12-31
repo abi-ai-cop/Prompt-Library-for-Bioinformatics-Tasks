@@ -18,7 +18,11 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 | [0009](prompts/0009-fixing-Trimmomatic-argument-parsing-errors-in-paired-end-NGS-data.md) Prompt Variants for Trimmomatic Bug Fix | Coding & pipelines | **Tested**  |
 | [0010](prompts/0010-automatic-machine-learning-model-and-parameter-selection-for-hierarchical-genomic-classifiers.md) Automatic ML model selection for hierarchical genomic classifiers | Coding & pipelines | **Tested**  |
 | [0011](prompts/0011-citation-hunting-does-asking-for-honesty-help-and-does-web-search.md) Citation hunting | Literature & writing | **Tested**  |
-| [0012](prompts/0009-fixing-Trimmomatic-argument-parsing-errors-in-paired-end-NGS-data.md) Prompt Variants for Trimmomatic Bug Fix | Coding & pipelines | **Tested**  |
+| [0012](prompts/0012-explain-code-for-counting-categories-of-treatment-outcome-of-a-hospital-in-simple-language.md) Explain code in simple langage | Literature & writing | **Tested**  |
+| [0013](0013-automatic-core-or-accessory-genome-and-pathway-analysis-using-panaroo,-MAUVE,-and-EggNOC-v.2.0.md) Automatic core/accessory genome and pathway analysis | Coding & pipelines | **Tested**  |
+| [0014](prompts/0014-comparing-AI-models-for-scientific-conference-slides-using-HIV-prevention-knowledge-survey-data.md) Comparing AI Models for HIV Prevention Research Slides | Literature & writing | **Tested**  |
+| [0015](prompts/0015-reference-list-integrity.md) Reference List Formatting and Error Check | Literature & writing | **Tested**  |
+
 The entries are marked tested only after they have been run and the results recorded.
 
 ---
