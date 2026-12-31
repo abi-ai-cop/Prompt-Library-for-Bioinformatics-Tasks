@@ -19,7 +19,7 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 | [0010](prompts/0010-automatic-machine-learning-model-and-parameter-selection-for-hierarchical-genomic-classifiers.md) Automatic ML model selection for hierarchical genomic classifiers | Coding & pipelines | **Tested**  |
 | [0011](prompts/0011-citation-hunting-does-asking-for-honesty-help-and-does-web-search.md) Citation hunting | Literature & writing | **Tested**  |
 | [0012](prompts/0012-explain-code-for-counting-categories-of-treatment-outcome-of-a-hospital-in-simple-language.md) Explain code in simple langage | Literature & writing | **Tested**  |
-| [0013](0013-automatic-core-or-accessory-genome-and-pathway-analysis-using-panaroo,-MAUVE,-and-EggNOC-v.2.0.md) Automatic core/accessory genome and pathway analysis | Coding & pipelines | **Tested**  |
+| [0013](prompts/0013-automatic-core-accessory-genome-pathway-analysis.md) Automatic core/accessory genome and pathway analysis | Coding & pipelines | **Tested**  |
 | [0014](prompts/0014-comparing-AI-models-for-scientific-conference-slides-using-HIV-prevention-knowledge-survey-data.md) Comparing AI Models for HIV Prevention Research Slides | Literature & writing | **Tested**  |
 | [0015](prompts/0015-reference-list-integrity.md) Reference List Formatting and Error Check | Literature & writing | **Tested**  |
 | [0016](prompts/0016-verifying-and-formatting-reference-lists.md) Verify and format a supplied APA 7 reference list | Literature & writing | **Tested**  |
