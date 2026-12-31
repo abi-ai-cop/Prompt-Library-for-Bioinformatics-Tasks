@@ -7,7 +7,7 @@
 | **ID** | 0003 |
 | **Domain** | Literature & writing |
 | **Organism or data type** | Human tuberculosis genomics; three published full-text research papers (PDFs) |
-| **Author** | Abdulaziz Mohammed, Biomedical Engineering, Minia University, Egypt, 0009-0003-7576-9156 |
+| **Author** | Abdelaziz Mohamed Abdelaziz Hassan, Biomedical Engineering, Minia University, Egypt, 0009-0003-7576-9156 |
 | **Date tested** | 2026-10-29 |
 | **Model(s) tested** | OpenAI GPT-6 (High thinking); Google Gemini 4 Argon (High thinking) |
 | **Licence** | CC BY 4.0 |
