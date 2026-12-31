@@ -1,6 +1,6 @@
 # ABI AI CoP — Shared Prompt Library for Bioinformatics
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25843995.svg)](https://doi.org/10.5281/zenodo.25843995)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25843994.svg)](https://doi.org/10.5281/zenodo.25843994)
 
 A community-authored, citable collection of tested prompts for LLM-assisted
 bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatics**.
@@ -103,9 +103,9 @@ CITATION.cff
 
 | Domain | Lead | Working session | Entries in v0.1.0 |
 |---|---|---|---:|
-| Literature & writing | Yaa Adutwumwaa Obeng | 29 October 2026 | 8 |
-| Coding & pipelines | Saifeldeen Elshahawy | 25 November 2026 | 11 |
-| Genomics & annotation | Chioma Oselu and Musalula Sinkala | 14 December 2026 | 5 |
+| Literature & writing | Yaa Adutwumwaa Obeng | 19 October 2026 | 8 |
+| Coding & pipelines | Saifeldeen Elshahawy | 15 November 2026 | 11 |
+| Genomics & annotation | Chioma Oselu and Musalula Sinkala| 14 December 2026 | 5 |
 
 ## Licence and citation
 
