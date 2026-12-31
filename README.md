@@ -22,6 +22,14 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 | [0013](0013-automatic-core-or-accessory-genome-and-pathway-analysis-using-panaroo,-MAUVE,-and-EggNOC-v.2.0.md) Automatic core/accessory genome and pathway analysis | Coding & pipelines | **Tested**  |
 | [0014](prompts/0014-comparing-AI-models-for-scientific-conference-slides-using-HIV-prevention-knowledge-survey-data.md) Comparing AI Models for HIV Prevention Research Slides | Literature & writing | **Tested**  |
 | [0015](prompts/0015-reference-list-integrity.md) Reference List Formatting and Error Check | Literature & writing | **Tested**  |
+| [0016](prompts/0016-verifying-and-formatting-reference-lists.md) Verify and format a supplied APA 7 reference list | Literature & writing | **Tested**  |
+| [0017](prompts/0017-comparison-table-without-invention.md) Evaluation of Table Generation Performance of Published Papers | Literature & writing | **Tested**  |
+| [0018](prompts/0018-generate-a-working-Manta-command-for-structural-variant-calling-from-a-BAM.md) Generate a working Manta command for structural variant calling from a BAM | Coding & pipelines | **Tested**  |
+| [0019](prompts/0019-building-a-reproducible-RNA-seq-pipeline-using-nextflow-DSL2.md) Develop a Nextflow pipeline for paired-end RNA-seq analysis | Coding & pipelines | **Tested**  |
+| [0020](prompts/0020-comparing-ai-generated-automated-tests-for-a-bash-based-bacterial-genome-downloader.md) Test a Bash bacterial genome downloader for reliability | Coding & pipelines | **Tested**  |
+| [0021](prompts/0021-debugging-a-real-bioinformatics-script.md) Debug a bash script produces empty bed file | Coding & pipelines | **Tested**  |
+| [0022](prompts/0022-comparing-human-and-cassava-WGS-genome-resource-recommendations.md) Compare genome resources for human and cassava WGS | Genomics & annotation | **Tested**  |
+| [0023](prompts/0023-check-rsID-variant-annotations-against-Ensembl.md) Check rsID variant annotations from a language model against Ensembl | Genomics & annotation | **Tested**  |
 
 The entries are marked tested only after they have been run and the results recorded.
 
