@@ -14,7 +14,8 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 | [0005](prompts/0005-human-milk-bank-studies.md) Summarizing peer-reviewed studies | Literature & writing | **Tested**  |
 | [0006](prompts/0006-weakly-supervised-hypothesis-driven-machine-learning-pipelines.md) Hypothesis learning and testing | Coding & pipelines | **Tested**  |
 | [0007](prompts/0007-interpreting-stable-SNP-signals-in-rheumatoid-arthritis.md) Interpret stable RA SNP signals | Genomics & annotation | **Tested**  |
-| [0008](prompts/0008-using-the-wrong-FastQC-input-format.md) Interpret stable RA SNP signals | Genomics & annotation | **Tested**  |
+| [0008](prompts/0008-using-the-wrong-FastQC-input-format.md) Prompt Variants for NGS QC Script Debugging | Coding & pipelines | **Tested**  |
+| [0009](prompts/0009-fixing-Trimmomatic-argument-parsing-errors-in-paired-end-NGS-data.md) Prompt Variants for Trimmomatic Bug Fix | Coding & pipelines | **Tested**  |
 
 The entries are marked tested only after they have been run and the results recorded.
 
