@@ -1,5 +1,7 @@
 # ABI AI CoP — Shared Prompt Library for Bioinformatics
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25843995.svg)](https://doi.org/10.5281/zenodo.25843995)
+
 A community-authored, citable collection of tested prompts for LLM-assisted
 bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatics**.
 
