@@ -16,7 +16,9 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 | [0007](prompts/0007-interpreting-stable-SNP-signals-in-rheumatoid-arthritis.md) Interpret stable RA SNP signals | Genomics & annotation | **Tested**  |
 | [0008](prompts/0008-using-the-wrong-FastQC-input-format.md) Prompt Variants for NGS QC Script Debugging | Coding & pipelines | **Tested**  |
 | [0009](prompts/0009-fixing-Trimmomatic-argument-parsing-errors-in-paired-end-NGS-data.md) Prompt Variants for Trimmomatic Bug Fix | Coding & pipelines | **Tested**  |
-
+| [0010](prompts/0010-automatic-machine-learning-model-and-parameter-selection-for-hierarchical-genomic-classifiers.md) Automatic ML model selection for hierarchical genomic classifiers | Coding & pipelines | **Tested**  |
+| [0011](prompts/0011-citation-hunting-does-asking-for-honesty-help-and-does-web-search.md) Citation hunting | Literature & writing | **Tested**  |
+| [0012](prompts/0009-fixing-Trimmomatic-argument-parsing-errors-in-paired-end-NGS-data.md) Prompt Variants for Trimmomatic Bug Fix | Coding & pipelines | **Tested**  |
 The entries are marked tested only after they have been run and the results recorded.
 
 ---
