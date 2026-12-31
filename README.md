@@ -51,10 +51,11 @@ The entries are marked tested only after they have been run and the results reco
    date. The library is re-validated annually, so behavioural drift is translated into
    longitudinal data.
 
-## Time of contribution : about twenty minutes
+## Contributing
 
-You need a laptop and access to any LLM. No compute cluster, no funding, no
-prior AI research experience.
+A first entry takes about twenty minutes. You need a laptop and access to any LLM, no compute cluster, no funding, no prior AI research experience.
+
+Some entries may go much further, such as running a generated workflow and verifying its output over several days. 
 
 1. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) and the reference entry,
    [`prompts/0001`](prompts/0001-nextflow-failing-process-debug.md).
