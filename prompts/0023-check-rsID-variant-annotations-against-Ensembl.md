@@ -2,7 +2,7 @@ The same entry is submitted as a file in pull request #28.
 
 ### Short title
 
-G 2 — Check rsID variant annotations from a language model against Ensembl
+Check rsID variant annotations from a language model against Ensembl
 
 ### Domain
 
