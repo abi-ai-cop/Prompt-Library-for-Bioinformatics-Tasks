@@ -48,7 +48,7 @@ The entries are marked tested only after they have been run and the results reco
    that makes a pipeline report success on data that was never there.
 
 3. **Versioned and re-tested.** Every entry is stamped with model, version, and
-   date. The library is re-validated annually, so behavioural drift is translate into
+   date. The library is re-validated annually, so behavioural drift is translated into
    longitudinal data.
 
 ## Time of contribution : about twenty minutes
@@ -70,7 +70,7 @@ The authorship on the resource paper follows [`AUTHORSHIP_CRITERIA.md`](AUTHORSH
 
 ## Structuration of an entry
 
-Each entry consists in one **task**, several **prompt variants** for it, tested 
+Each entry consists of one **task**, several **prompt variants** for it, tested 
 across **more than one model**. Holding the task constant and varying the prompt 
 isolates the effect of the prompt rather than the effect of the problem. This 
 design comes from Saifeldeen Elshahawy's original prompt library, on which this 
