@@ -68,7 +68,7 @@ Extending an existing entry by adding a variant, or running one on a different m
 The contributors are named in `CONTRIBUTORS.md` and in the Zenodo record.
 The authorship on the resource paper follows [`AUTHORSHIP_CRITERIA.md`](AUTHORSHIP_CRITERIA.md).
 
-## Structuration of an entry
+## Entry design
 
 Each entry consists of one **task**, several **prompt variants** for it, tested 
 across **more than one model**. Holding the task constant and varying the prompt 
@@ -76,7 +76,7 @@ isolates the effect of the prompt rather than the effect of the problem. This
 design comes from Saifeldeen Elshahawy's original prompt library, on which this 
 repository is built.
 
-## Structure
+## Repository structure
 
 ```
 prompts/           one file per entry, NNNN-short-title.md
