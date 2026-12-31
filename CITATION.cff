@@ -9,15 +9,35 @@ abstract: >-
   with emphasis on African biological data, documented model failure modes,
   and version-stamped re-validation.
 authors:
-  - given-names: "{{GIVEN}}"
-    family-names: "{{FAMILY}}"
-    affiliation: "{{AFFILIATION}}"
-    orcid: "https://orcid.org/{{ORCID}}"
-repository-code: "https://github.com/{{ORG}}/{{REPO}}"
+  - given-names: "Aïda"
+    family-names: "Ouangraoua"
+    affiliation: "Université de Sherbrooke"
+    orcid: "https://orcid.org/0000-0002-2040-4948"
+  - given-names: "Saifeldeen"
+    family-names: "Elshahawy"
+    affiliation: "University of Cape Town"
+    orcid: "https://orcid.org/0000-0003-0143-2596"
+  - given-names: "Yossra"
+    family-names: "El-Tony"
+    affiliation: "University of Bahrain"
+    orcid: "https://orcid.org/0009-0004-2668-1649"
+  - given-names: "Abdelaziz Mohamed Abdelaziz"
+    family-names: "Hassan"
+    affiliation: "Minia University"
+    orcid: "https://orcid.org/0009-0003-7576-9156"
+  - given-names: "Yaa Adutwumwaa"
+    family-names: "Obeng"
+    affiliation: "St. Patrick Catholic Hospital, Offinso"
+    orcid: "https://orcid.org/0009-0002-0465-5816"
+  - given-names: "Oleg"
+    family-names: "Reva"
+    affiliation: "University of Pretoria"
+    orcid: "https://orcid.org/0000-0002-5459-2772"
+repository-code: "https://github.com/abi-ai-cop/Prompt-Library-for-Bioinformatics-Tasks"
 url: "https://www.bioinformaticsinstitute.africa/communities-practice/Artificial-Intelligence"
 license: CC-BY-4.0
 version: "0.1.0"
-date-released: "2026-12-{{DD}}"
+date-released: "2026-12-31"
 keywords:
   - bioinformatics
   - large language models
