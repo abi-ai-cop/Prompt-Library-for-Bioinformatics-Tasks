@@ -109,7 +109,15 @@ CITATION.cff
 
 ## Licence and citation
 
-Prompts and documentation: **CC BY 4.0**. Cite via `CITATION.cff` or the Zenodo DOI.
+Prompts and documentation: **CC BY 4.0**.
+
+Elshahawy S, El-Tony Y, Fadlelmola FM, Hassan AMA, Obeng YA, Onyido CO, Reva O,
+Sinkala M, Ubokobong E, Ouangraoua A. *ABI AI CoP Shared Prompt Library for
+Bioinformatics* (v0.1.0). Zenodo, 2026.
+[10.5281/zenodo.25843995](https://doi.org/10.5281/zenodo.25843995)
+
+Cite the version DOI above for v0.1.0, or the concept DOI on the Zenodo record to cite
+the library in general. `CITATION.cff` carries the same metadata in machine-readable form.
 
 ## Responsible use
 
