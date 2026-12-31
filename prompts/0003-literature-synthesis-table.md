@@ -1,10 +1,5 @@
 # 0003 — Synthesise a set of papers into a comparison table and background section
 
-> ** UNTESTED DRAFT.** This entry has not been run against any model. The prompt text,
-> expected outputs, limitations, and failure modes are just proposals.
-> Do not cite or rely on it until it has been tested and the placeholders filled.
-> ** OWNER: needed.** Reserved for the October working session (Literature & writing).
-
 ## Metadata
 
 | Field | Value |
