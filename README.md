@@ -30,6 +30,7 @@ bioinformatics, built by the **ABI Community of Practice on AI for Bioinformatic
 | [0021](prompts/0021-debugging-a-real-bioinformatics-script.md) Debug a bash script produces empty bed file | Coding & pipelines | **Tested**  |
 | [0022](prompts/0022-comparing-human-and-cassava-WGS-genome-resource-recommendations.md) Compare genome resources for human and cassava WGS | Genomics & annotation | **Tested**  |
 | [0023](prompts/0023-check-rsID-variant-annotations-against-Ensembl.md) Check rsID variant annotations from a language model against Ensembl | Genomics & annotation | **Tested**  |
+| [0024](prompts/0024-variant-annotation-against-reference-databases.md) Annotate three human rsIDs against GRCh38 | Genomics & annotation | **Tested**  |
 
 The entries are marked tested only after they have been run and the results recorded.
 
