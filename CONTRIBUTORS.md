@@ -17,7 +17,7 @@ This file is updated after every working session. It is public so that the autho
 | Effiong Ubokobong | Independent Researcher | 0009-0004-2463-2501 | 1 | 0 | 9 | |
 | Godspower Akinmade | Mountain Top University, Nigerian Institute of Medical Research | 0009-0009-0993-7522 | 1 | 2 | 3 | |
 | Samuel Babatunde Olawuyi | Independent contributor | 0009-0003-7929-4805 | 1 | 4 | 2 | |
-| Prince Acquah Rockson | Kwame Nkrumah University of Science and Technology, University of Cape Coast | 0009-0000-1159-3807 | 0 | 5 | 0 | Hackathon organizing committee |
+| Prince Acquah Rockson | Kwame Nkrumah University of Science and Technology, University of Cape Coast | 0009-0000-1159-3807 | 0 | 5 | 0 | Reviewer recruitment |
 | Joash Joshua Ayo | Uganda Christian University | 0009-0007-1642-0172 | 0 | 7 | 0 | |
 | Nozipho Magagula |  Tshwane University of Technology | 0000-0002-4814-8771 | 0 | 3 | 0 | |
 
